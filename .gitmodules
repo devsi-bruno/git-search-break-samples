@@ -1,0 +1,3 @@
+[submodule "submodule-only"]
+	path = submodule-only
+	url = https://github.com/devsi-bruno/git-search-break-submodule.git
